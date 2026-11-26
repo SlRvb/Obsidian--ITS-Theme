@@ -25,11 +25,12 @@
     [data-callout-metadata~="ttl-c"], 
     [data-callout-metadata~="title-center"]
 ) {
-    & .callout-title { justify-content: center; }
+    & .callout-title { justify-content: center; align-items: center; }
     
     & .callout-title-inner {
         display: block;
         flex: unset;
+        text-align: center;
     }
 }
 
@@ -44,4 +45,19 @@
     --table-text-size: var(--font-smallest);
     
     font-size: var(--font-text-size);
+}
+
+
+// Text Justified
+.callout.callout:is(
+    [data-callout-metadata~='text-justify'],
+    [data-callout-metadata~='txt-j']
+) > .callout-content > * {
+    
+    text-align: justify;
+    // word-spacing: -.05em;
+    word-spacing: .05em;
+    // letter-spacing: .01em;
+    // text-justify: distribute;
+    text-justify:inter-word;
 }

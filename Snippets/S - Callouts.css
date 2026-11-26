@@ -519,11 +519,13 @@
 .callout.callout:is([data-callout-metadata~=ttl-c],
 [data-callout-metadata~=title-center]) .callout-title {
   justify-content: center;
+  align-items: center;
 }
 .callout.callout:is([data-callout-metadata~=ttl-c],
 [data-callout-metadata~=title-center]) .callout-title-inner {
   display: block;
   flex: unset;
+  text-align: center;
 }
 
 .callout.callout:is([data-callout-metadata~=text-small],
@@ -532,6 +534,13 @@
   --tag-size: var(--font-smallest);
   --table-text-size: var(--font-smallest);
   font-size: var(--font-text-size);
+}
+
+.callout.callout:is([data-callout-metadata~=text-justify],
+[data-callout-metadata~=txt-j]) > .callout-content > * {
+  text-align: justify;
+  word-spacing: 0.05em;
+  text-justify: inter-word;
 }
 
 /*Infobox*/
@@ -1145,16 +1154,16 @@
   padding-top: 7px;
 }
 
-.view-content > div:is(.markdown-source-view, .markdown-reading-view) > div {
+.view-content > div:is(.markdown-source-view, .markdown-reading-view) > div:not(.document-search-container) {
   container: note/inline-size;
 }
 
-@container note (max-width: 500px) {
+@container note (width < 500px) {
   .callout[data-callout~=cards] .callout-content {
     --callout-cards-columns: 2;
   }
 }
-@container note (max-width: 300px) {
+@container note (width < 300px) {
   .callout[data-callout~=cards] .callout-content {
     --callout-cards-columns: 1;
   }
@@ -1961,26 +1970,41 @@ body:not(.default-callout-quote, .callout-no-quote) .callout.callout[data-callou
 }
 
 .callout-alternate-line .callout,
-.callout.callout[data-callout-metadata~=alt-line] {
+.callout.callout[class][class][data-callout-metadata~=alt-line] {
   border: 0;
   background-color: transparent;
+  box-shadow: none;
   --callout-padding: 0;
   --callout-title-padding: 5px 10px;
-  --callout-content-padding: 0px 10px 10px;
+  --callout-content-padding: 10px;
 }
 .callout-alternate-line .callout .callout-title,
-.callout.callout[data-callout-metadata~=alt-line] .callout-title {
+.callout.callout[class][class][data-callout-metadata~=alt-line] .callout-title {
   background: transparent;
   border-bottom: 2px solid var(--table, var(--background-modifier-border));
 }
 .callout-alternate-line .callout .callout-fold,
-.callout.callout[data-callout-metadata~=alt-line] .callout-fold {
+.callout.callout[class][class][data-callout-metadata~=alt-line] .callout-fold {
   color: var(--callout-color);
 }
 .callout-alternate-line .callout .callout-content.callout-content,
-.callout.callout[data-callout-metadata~=alt-line] .callout-content.callout-content {
+.callout.callout[class][class][data-callout-metadata~=alt-line] .callout-content.callout-content {
   border: 0;
   border-bottom: 1px solid color-mix(in srgb, var(--callout-color), transparent 50%);
+}
+
+.callout-box .callout,
+.callout.callout:is([data-callout-metadata~=callout-box], [data-callout-metadata~=c-box]) {
+  background-color: transparent;
+  --callout-border-opacity: .7;
+  --callout-border-width: 2px;
+  --callout-title-padding: 2px 0px;
+  --callout-content-padding: 10px 0px 5px 0px;
+  box-shadow: 4px 4px 0 color-mix(in srgb, var(--callout-color), transparent 30%);
+}
+.callout-box .callout .callout-title strong,
+.callout.callout:is([data-callout-metadata~=callout-box], [data-callout-metadata~=c-box]) .callout-title strong {
+  color: var(--callout-color);
 }
 
 .callout-bordered .callout:not([data-callout-metadata~=callout-block],
@@ -2039,10 +2063,6 @@ body:not(.default-callout-quote, .callout-no-quote) .callout.callout[data-callou
     display: flex !important;
   }
 }
-.markdown-rendered table tr {
-  height: unset;
-}
-
 .callout.callout.callout {
   --callout-blend-mode: normal;
   margin: var(--callout-margin);

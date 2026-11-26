@@ -62,12 +62,14 @@
 // }
 
 .callout-alternate-line .callout,
-.callout.callout[data-callout-metadata~="alt-line"] {
+.callout.callout[class][class][data-callout-metadata~="alt-line"] {
     border: 0;
     background-color: transparent;
+    box-shadow: none;
+    
     --callout-padding: 0;
     --callout-title-padding: 5px 10px;
-    --callout-content-padding: 0px 10px 10px;
+    --callout-content-padding: 10px;
 
     & .callout-title {
         background: transparent; 
@@ -81,6 +83,25 @@
         border-bottom: 1px solid color-mix(in srgb, var(--callout-color), transparent 50%);
     }
 }
+
+.callout-box .callout,
+.callout.callout:is([data-callout-metadata~="callout-box"], [data-callout-metadata~="c-box"])
+{
+    background-color: transparent;
+    --callout-border-opacity: .7;
+    --callout-border-width: 2px;
+    --callout-title-padding: 2px 0px;
+    --callout-content-padding: 10px 0px 5px 0px;
+
+    box-shadow: 4px 4px 0 color-mix(in srgb, var(--callout-color), transparent 30%);
+
+    & .callout-title strong { color: var(--callout-color); }
+
+}
+
+
+
+
 
 .callout-bordered .callout:not(
     [data-callout-metadata~='callout-block'], 

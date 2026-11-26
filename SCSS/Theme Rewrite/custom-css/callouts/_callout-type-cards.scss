@@ -290,12 +290,16 @@
 
 
 // Sizing Fixes for Note/Device sizes
-.view-content > div:is(.markdown-source-view, .markdown-reading-view) > div
-{ container: note / inline-size; }
+.view-content > div:is(.markdown-source-view, .markdown-reading-view) > div:not(
+    .document-search-container
+) //some divs appear above the note editor, do NOT apply this to those
+{
+    container: note / inline-size;
+}
 
-@container note (max-width: 500px) {
+@container note (width < 500px) { // smaller than 500px, 2 columns
     .callout[data-callout~=cards] .callout-content { --callout-cards-columns: 2; }
 }
-@container note (max-width: 300px) {
+@container note (width < 300px) { // smaller than 300px, 1 columns
     .callout[data-callout~=cards] .callout-content { --callout-cards-columns: 1; }
 }

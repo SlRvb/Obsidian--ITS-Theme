@@ -5,12 +5,12 @@
     --hr-image: ; 
 }
 
-.hr-center-vertically .hr { 
-    --hr-thickness: 0;
-    --hr-alignment: -50%;
+// .hr-center-vertically .hr { 
+//     --hr-thickness: 0;
+//     --hr-alignment: -50%;
     
-    & hr { 
-        --hr-color: var(--hr); 
-        --hr-thickness: 2px; 
-    }
-}
+//     & hr { 
+//         --hr-color: var(--hr); 
+//         --hr-thickness: 2px; 
+//     }
+// }

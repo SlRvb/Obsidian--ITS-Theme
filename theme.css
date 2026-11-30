@@ -1909,10 +1909,10 @@ settings:
         type: heading
         level: 2 
         collapsed: true
-    -
-        title: Horizontal Line Centered Vertically
-        id: hr-center-vertically
-        type: class-toggle
+    #-
+    #    title: Horizontal Line Centered Vertically
+    #    id: hr-center-vertically
+    #    type: class-toggle
     -
         title: Horizontal Line Height
         id: hr-thickness
@@ -5102,7 +5102,7 @@ body {
   --hr-color: var(--hr);
   --hr-thickness: 2px;
   --hr-width: auto;
-  --hr-alignment: -50%, -50%;
+  --hr-alignment: -50%;
   --hr-text-offset: 12px;
 }
 
@@ -5127,11 +5127,6 @@ body {
   text-shadow: 0 0 0 var(--hr-icon-color);
   padding: 0 var(--hr-icon-padding-x);
   background-color: var(--hr-icon-background);
-}
-
-.hr.cm-line {
-  border-top: var(--hr-thickness) solid var(--hr);
-  --hr-color: transparent;
 }
 
 .markdown-source-view.mod-cm6 .cm-content :is(.hr, .HyperMD-hr) {
@@ -12854,15 +12849,6 @@ body {
 .hr-tog.hr-tog div {
   --hr-icon-symbol: ;
   --hr-image: ;
-}
-
-.hr-center-vertically .hr {
-  --hr-thickness: 0;
-  --hr-alignment: -50%;
-}
-.hr-center-vertically .hr hr {
-  --hr-color: var(--hr);
-  --hr-thickness: 2px;
 }
 
 .hide-inline-title .inline-title {

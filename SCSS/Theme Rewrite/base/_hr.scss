@@ -8,10 +8,9 @@ body {
     --hr-color: var(--hr);
     --hr-thickness: 2px;
     --hr-width: auto;
-    --hr-alignment: -50%, -50%;
+    --hr-alignment: -50%;
     --hr-text-offset: 12px;
 }
-
 
 /*Stylized HR/Horizontal Line*/
 .hr.cm-line:not(.cm-active),
@@ -53,12 +52,11 @@ body {
         background-color: var(--hr-icon-background); //Color bg to cover line
     }
 }
-//Live Preview hr
-.hr.cm-line { 
-    border-top: var(--hr-thickness) solid var(--hr); 
-    --hr-color: transparent; 
-}
-
+// //Live Preview hr top line
+// .hr.cm-line { 
+//     border-top: var(--hr-thickness) solid var(--hr); 
+//     --hr-color: transparent; 
+// }
 
 
 //Unset Live Preview's Contain Paint for HR & Plugins

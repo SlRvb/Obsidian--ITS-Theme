@@ -11274,7 +11274,17 @@ body.canvas-milanote.canvas-milanote {
   --bases-table-border-color: var(--table);
 }
 
-.bases-non-its-styling .bases-view.bases-view {
+.bases-embed[alt~=txt-c] .bases-cards-line {
+  align-items: center;
+  justify-content: center;
+}
+
+.bases-embed:is([alt~=title-center], [alt~=ttl-c]) .bases-cards-property.mod-title {
+  justify-content: center;
+}
+
+.bases-non-its-styling .bases-view.bases-view,
+.bases-embed[alt~=no-its] {
   --bases-table-header-background: var(--note);
   --bases-table-header-color: var(--text-normal);
   --bases-table-column-alt-background: transparent;
@@ -11283,35 +11293,61 @@ body.canvas-milanote.canvas-milanote {
   --table-border-color: var(--table);
 }
 
+.bases-embed[alt~=minimal] .bases-header {
+  display: none;
+}
+.bases-embed[alt~=minimal] .bases-view {
+  scrollbar-gutter: auto;
+}
+
+.bases-embed[alt~=dim-header] {
+  --bases-header-height: 30px;
+}
+.bases-embed[alt~=dim-header]:not(:hover) .bases-toolbar-item {
+  opacity: 20%;
+}
+
+.bases-embed:is([alt~=no-labels], [alt~=no-label], [alt~=no-lbl]) .bases-cards-label {
+  display: none;
+}
+
 /* Notion-ize Cards */
-.bases-notion-cards .bases-cards-item {
+.bases-notion-cards .bases-cards-item,
+.bases-embed[alt~=notion-cards] .bases-cards-item {
   gap: 0px;
   padding: 0 0 var(--size-4-2) 0;
   box-shadow: 0 0 5px var(--outline), 0 0 6px var(--outline);
   transition: none;
 }
-.bases-notion-cards .bases-cards-item:hover {
+.bases-notion-cards .bases-cards-item:hover,
+.bases-embed[alt~=notion-cards] .bases-cards-item:hover {
   background-color: var(--background-modifier-border-hover);
 }
-.bases-notion-cards .bases-cards-property {
+.bases-notion-cards .bases-cards-property,
+.bases-embed[alt~=notion-cards] .bases-cards-property {
   display: flex;
   align-items: center;
   padding-inline-end: calc(var(--size-4-2) * 1.5);
 }
-.bases-notion-cards .bases-cards-property.mod-title {
+.bases-notion-cards .bases-cards-property.mod-title,
+.bases-embed[alt~=notion-cards] .bases-cards-property.mod-title {
   padding-top: calc(var(--size-4-1) + 2px);
   --link-color: var(--accent2-lite);
 }
-.bases-notion-cards .bases-cards-property.mod-title:hover {
+.bases-notion-cards .bases-cards-property.mod-title:hover,
+.bases-embed[alt~=notion-cards] .bases-cards-property.mod-title:hover {
   --link-color: var(--lite-accent);
 }
-.bases-notion-cards .bases-cards-property:not(.mod-title) *:not(input) {
+.bases-notion-cards .bases-cards-property:not(.mod-title) *:not(input),
+.bases-embed[alt~=notion-cards] .bases-cards-property:not(.mod-title) *:not(input) {
   height: calc(var(--bases-cards-line-height) - 4px);
 }
-.bases-notion-cards .bases-cards-property:not(.mod-title) *:not(input) .bases-rendered-value {
+.bases-notion-cards .bases-cards-property:not(.mod-title) *:not(input) .bases-rendered-value,
+.bases-embed[alt~=notion-cards] .bases-cards-property:not(.mod-title) *:not(input) .bases-rendered-value {
   padding: 0 var(--size-4-2) 0 2px;
 }
-.bases-notion-cards .bases-cards-label {
+.bases-notion-cards .bases-cards-label,
+.bases-embed[alt~=notion-cards] .bases-cards-label {
   padding: 0 5px 0 var(--size-4-2);
 }
 

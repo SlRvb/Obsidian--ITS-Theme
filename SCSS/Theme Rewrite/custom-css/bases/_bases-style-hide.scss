@@ -1,0 +1,15 @@
+
+.bases-embed[alt~=minimal] {
+    .bases-header { display: none; }
+    .bases-view { scrollbar-gutter: auto; }
+} 
+
+.bases-embed[alt~=dim-header] {
+    --bases-header-height: 30px;
+    &:not(:hover) .bases-toolbar-item { opacity: 20%; }
+}
+
+
+.bases-embed:is([alt~="no-labels"], [alt~="no-label"], [alt~="no-lbl"]) {
+    .bases-cards-label { display: none; }
+}

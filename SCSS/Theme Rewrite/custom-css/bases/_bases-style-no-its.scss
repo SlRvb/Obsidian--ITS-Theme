@@ -1,5 +1,8 @@
 // Remove ITS Styling: Disable Bases ITS Styling
-.bases-non-its-styling .bases-view.bases-view {
+.bases-non-its-styling .bases-view.bases-view,
+.bases-embed[alt~="no-its"]
+{
+    //table
     --bases-table-header-background: var(--note);
     --bases-table-header-color: var(--text-normal);
     --bases-table-column-alt-background: transparent;

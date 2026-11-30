@@ -8,3 +8,14 @@
 .bases-border-lines {
     --bases-table-border-color: var(--table);
 }
+
+
+
+//Text Alignment
+.bases-embed[alt~=txt-c] .bases-cards-line { 
+    align-items: center; 
+    justify-content: center; 
+}
+
+.bases-embed:is([alt~="title-center"], [alt~=ttl-c]) .bases-cards-property.mod-title 
+{ justify-content: center; }

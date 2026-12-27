@@ -23,6 +23,7 @@
         align-content: center;
         align-items: center;
         
+        & .callout-title-inner { width: 100%; }
         & em {
             display: block;
             font-style: normal;

@@ -17,6 +17,7 @@
     --callout-color: '';
     --callout-padding: 0;
     --callout-content-padding: 5px;
+    --callout-content-indent: var(--callout-content-padding);
     &:not([data-callout-metadata~="wfull"]) { --callout-margin: 0 0 0 5px; }
     
     background: var(--note, var(--background-primary));

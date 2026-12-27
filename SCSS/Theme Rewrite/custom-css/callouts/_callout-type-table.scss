@@ -3,10 +3,12 @@
 
 // .callout.callout[data-callout~="table"]
 .callout.callout {
+    
     &[data-callout-metadata~="table"] {
         border: 0;
         background-color: transparent;
         --callout-padding: 0;
+        --callout-content-indent: var(--callout-content-padding);
 
         & .callout-content {
             padding: 0;

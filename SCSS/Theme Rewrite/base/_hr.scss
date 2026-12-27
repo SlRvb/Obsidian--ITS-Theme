@@ -9,11 +9,11 @@ body {
     --hr-thickness: 2px;
     --hr-width: auto;
     --hr-alignment: -50%;
-    --hr-text-offset: 12px;
+    --hr-text-offset: -12px;
 }
 
 /*Stylized HR/Horizontal Line*/
-.hr.cm-line:not(.cm-active),
+.hr.cm-line:not(.cm-active) hr,
 .markdown-rendered hr {
     margin-left: auto;
     margin-right: auto;
@@ -44,6 +44,7 @@ body {
         left: 50%;
         transform: translate(var(--hr-alignment)) rotate(0deg);
         transform-origin: 50% 50%;
+        margin-top: var(--hr-text-offset);
         
         color: transparent;
         text-shadow: 0 0 0 var(--hr-icon-color);

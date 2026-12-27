@@ -3,6 +3,7 @@ body:not(.default-callout-quote, .callout-no-quote) .callout.callout[data-callou
     --callout-icon: "";
     --callout-color: rgb(var(--color-accent));
     --callout-padding: 20px 30px;
+    --callout-content-indent: var(--callout-content-padding);
     --callout-border-width: 0 0 0 4px;
     --callout-border-opacity: .7;
 

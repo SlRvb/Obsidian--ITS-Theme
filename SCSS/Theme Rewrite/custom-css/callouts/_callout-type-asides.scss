@@ -5,6 +5,7 @@
     --callout-icon: message-square;
     --callout-color: '';
     --callout-margin: 0 -1.2em 0 5px;
+    --callout-content-indent: var(--callout-content-padding);
 
     background-color: var(--aside-bg, var(--background-secondary));
     box-shadow: 

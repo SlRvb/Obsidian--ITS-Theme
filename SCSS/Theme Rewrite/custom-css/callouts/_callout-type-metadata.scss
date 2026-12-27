@@ -16,6 +16,7 @@ body:not(.callout-no-metadata) .callout.callout[data-callout~="Metadata" i] {
     // --callout-padding: 10px 24px 24px 24px;
     --callout-title-padding: 5px;
     --callout-content-padding: 0px 10px 10px;
+    --callout-content-indent: var(--callout-content-padding);
     --callout-shadow: 0px 0px 0px 1px var(--outline);
     
     // Title

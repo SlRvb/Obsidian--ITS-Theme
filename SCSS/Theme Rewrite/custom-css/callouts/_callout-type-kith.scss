@@ -3,10 +3,13 @@
     --callout-color: #73a7ca;
     
     border-color: color-mix(in srgb, var(--callout-color), transparent 70%);
+    
+    & .callout-title { align-items: center; }
 
     & .callout-title-inner {
         font-weight: unset;
         color: var(--callout-color);
+        width: 100%;
 
         //_Underscored Text_
         & em {
@@ -26,18 +29,19 @@
 
 
     //Types
-    &[data-callout-metadata="family"] {
+    &[data-callout-metadata~="family"] {
         --callout-icon: users;
+        --callout-color: var(--callout-brown);
     }
-    &[data-callout-metadata="friend"] {
+    &[data-callout-metadata~="friend"] {
         --callout-icon: user-check;
         --callout-color: #73ca90;
     }
-    &[data-callout-metadata="romantic"] {
+    &[data-callout-metadata~="romantic"] {
         --callout-icon: user-plus;
         --callout-color: #ca73b4;
     }
-    &[data-callout-metadata="antagonist"] {
+    &[data-callout-metadata~="antagonist"] {
         --callout-icon: user-x;
         --callout-color: #f14a4a;
     } 

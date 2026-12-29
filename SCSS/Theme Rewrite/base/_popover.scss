@@ -21,4 +21,13 @@
 }
 
 .mod-windows .lightbox { --lightbox-padding: 5px; }
-.lightbox-titlebar, .lightbox .modal-close-button { --lightbox-close-top: var(--size-4-4); }
+
+// .lightbox-titlebar, 
+// .lightbox .modal-close-button { --lightbox-close-top: var(--size-4-4); }
+
+.lightbox .lightbox-titlebar { background: transparent; }
+.lightbox-titlebar-text {
+    background: var(--lightbox-background);
+    padding: 10px 20px 7px; 
+    box-shadow: 0 0 0 2px var(--inactive), var(--shadow-l);
+}
